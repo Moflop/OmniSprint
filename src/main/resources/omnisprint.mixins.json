@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "mod.arcomit.omnisprint.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "omnisprint.refmap.json",
+  "mixins": [
+  ],
+  "client": [
+    "LocalPlayerMixin",
+    "InputMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

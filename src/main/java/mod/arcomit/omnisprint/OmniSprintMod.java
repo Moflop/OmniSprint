@@ -17,10 +17,7 @@ public class OmniSprintMod {
     public static final String MODID = "omnisprint";
     private static final Logger LOGGER = LogUtils.getLogger();
 
-    public OmniSprintMod() {
-        // 全方向疾跑通过Mixin实现，无需手动注册
-        LOGGER.info("OmniSprint mod initialized - Omnidirectional sprinting enabled via Mixin!");
-    }
+    public OmniSprintMod() {}
 
     public static ResourceLocation prefix(String path) {
         return new ResourceLocation(OmniSprintMod.MODID, path);

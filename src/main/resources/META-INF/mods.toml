@@ -9,7 +9,7 @@ displayName = "${mod_name}" #mandatory
 authors = "${mod_authors}" #optional
 credits="Arcomit, AbbyQAQ"
 displayURL = "https://www.curseforge.com/minecraft/mc-mods/omnisprint"
-logoFile="omnisprint.png"
+logoFile= "../logo.png"
 description = '''
 四向疾跑，让您的角色能够全方位疾跑。
 Omni Sprint allows your character to sprint in all directions.

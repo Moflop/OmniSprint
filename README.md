@@ -4,7 +4,7 @@
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-green?style=for-the-badge)](https://www.minecraft.net/)
 [![NeoForge](https://img.shields.io/badge/NeoForge-Compatible-orange?style=for-the-badge)](https://neoforged.net/)
 
-**XXX**，（简介）。
+**四向疾跑**，让你的角色能够朝任意方向疾跑（双击/疾跑键均可）。
 
 ---
 

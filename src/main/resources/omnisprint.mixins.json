@@ -1,13 +1,13 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "mod.arcomit.template.mixin",
+  "package": "mod.arcomit.omnisprint.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-
   ],
   "client": [
-
+    "InputMixin",
+    "LocalPlayerMixin"
   ],
   "injectors": {
     "defaultRequire": 1
